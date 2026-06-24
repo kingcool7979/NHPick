@@ -1,0 +1,10 @@
+{
+  "enabledMcpjsonServers": [
+    "notion"
+  ],
+  "permissions": {
+    "allow": [
+      "Bash(gh *)"
+    ]
+  }
+}
